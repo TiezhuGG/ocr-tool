@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.el-upload-dragger {
+  width: 100% !important;
+}
+
+.el-textarea__inner {
+  resize: vertical !important;
+}
+
+.el-card {
+  border-radius: 8px !important;
+}
